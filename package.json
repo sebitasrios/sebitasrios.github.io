@@ -1,0 +1,14 @@
+{
+  "name": "portafolio-sebastian-rios",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Portafolio estático con Tailwind CSS",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/tailwind.css --minify",
+    "dev": "tailwindcss -i ./src/input.css -o ./assets/css/tailwind.css --watch",
+    "build:dev": "tailwindcss -i ./src/input.css -o ./assets/css/tailwind.css"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

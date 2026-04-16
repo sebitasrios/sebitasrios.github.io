@@ -1,0 +1,57 @@
+/**
+ * Complementos mínimos al layout Tailwind:
+ * menú móvil, cursor typed, foto de perfil opcional.
+ */
+
+/* Navegación activa */
+.navmenu a.active {
+  background-color: rgba(13, 110, 253, 0.1);
+  color: #0d6efd;
+}
+
+/* Icono al pasar el cursor (solo escritorio, barra colapsada) */
+@media (min-width: 1280px) {
+  .nav-link .navicon {
+    transition: transform 0.2s ease;
+  }
+
+  .nav-link:hover .navicon {
+    transform: scale(1.08);
+  }
+}
+
+/* Menú lateral móvil */
+@media (max-width: 1279px) {
+  body.nav-open .header {
+    transform: translateX(0);
+  }
+}
+
+body.nav-open::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 1025;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* Cursor efecto typed */
+.typed-cursor {
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Foto de perfil — descomenta y coloca tu imagen en assets/img/
+.profile-placeholder {
+  background: url("../img/profile.jpg") center / cover no-repeat;
+  font-size: 0;
+}
+.profile-placeholder i {
+  display: none;
+}
+*/
